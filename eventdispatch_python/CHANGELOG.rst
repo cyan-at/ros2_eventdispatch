@@ -13,6 +13,9 @@ Changelog for package eventdispatch_python
 * Refactor: one run() for every queue dispatch, with idle() / drain() / after_drain() hooks; SimClockCSBQCVED overrides hooks instead of run()
 * Fix: a failed dispatch still releases its event; a failing finish or run_outcome no longer kills the sim driver
 * Fix: SimClockCSBQCVED.cancel of an id that is not pending is a no-op
+* Fix: two TimerWaits on the same key no longer clobber each other
+* Fix: the dispatch switch guard releases its lock when the guarded call raises; EventThread uses is_set()
+* The drain takes the queue a batch at a time (was pop(0) per item, n^2)
 * Contributors: Charlie Yan
 
 0.3.1 (2026-11-28)
