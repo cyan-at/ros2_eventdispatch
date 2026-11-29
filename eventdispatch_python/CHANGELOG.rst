@@ -16,6 +16,7 @@ Changelog for package eventdispatch_python
 * Fix: two TimerWaits on the same key no longer clobber each other
 * Fix: the dispatch switch guard releases its lock when the guarded call raises; EventThread uses is_set()
 * The drain takes the queue a batch at a time (was pop(0) per item, n^2)
+* Fix: a completing CompositeSemaphore round swaps its rights out in O(1) (was a race that wedged the semaphore); released rights are forgotten
 * Contributors: Charlie Yan
 
 0.3.1 (2026-11-28)
