@@ -9,6 +9,8 @@ Changelog for package eventdispatch_python
 * SimClockCSBQCVED reads cs_set under cs_cv_l
 * CSWaits never overlap: the CS gate also rejects overlap with an earlier CSWait in the same batch; one hash lookup per left
 * Fix: an empty queue item on a CS dispatch is skipped instead of raising
+* Fix: the drain loop releases the queue lock on shutdown and on a hook exception
+* Refactor: one run() for every queue dispatch, with idle() / drain() / after_drain() hooks; SimClockCSBQCVED overrides hooks instead of run()
 * Contributors: Charlie Yan
 
 0.3.1 (2026-11-28)
