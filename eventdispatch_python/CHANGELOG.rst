@@ -17,6 +17,7 @@ Changelog for package eventdispatch_python
 * Fix: the dispatch switch guard releases its lock when the guarded call raises; EventThread uses is_set()
 * The drain takes the queue a batch at a time (was pop(0) per item, n^2)
 * Fix: a completing CompositeSemaphore round swaps its rights out in O(1) (was a race that wedged the semaphore); released rights are forgotten
+* Fix: SimClockCSBQCVED.cancel is safe from any thread (a cancel could kill the driver); no PREEMPTED record for an event that then fires
 * Contributors: Charlie Yan
 
 0.3.1 (2026-11-28)
