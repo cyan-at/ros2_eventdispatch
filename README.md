@@ -14,7 +14,7 @@ It does so with 3 packages in this upstream super-repo.
 1. **Package:** [`ros2_eventdispatch` on index.ros.org](https://index.ros.org/r/ros2_eventdispatch/), released for Humble, Jazzy, Kilted and Rolling.
 2. **Install:** `sudo apt install ros-$ROS_DISTRO-eventdispatch-ros2` (also installs `eventdispatch_python` and `eventdispatch_ros2_interfaces`). From source: clone this repo into a colcon workspace's `src/`, then `colcon build`.
 3. **Use:** `ros2 launch eventdispatch_ros2 stage.launch node_name:=ed1 events_module_path:=/path/to/folder_with_events_py` (see [ed_node](#ed_node) below).
-4. **Other languages:** [Python](https://github.com/cyan-at/python-eventdispatch) · [Go](https://github.com/cyan-at/go-eventdispatch) · [Kotlin](https://github.com/cyan-at/kotlin-eventdispatch) · [TypeScript](https://github.com/cyan-at/typescript-eventdispatch); all follow the [spec](https://github.com/cyan-at/eventdispatch-spec).
+4. **Other languages:** [Python](https://github.com/cyan-at/python-eventdispatch) · [Go](https://github.com/cyan-at/go-eventdispatch) · [Kotlin](https://github.com/cyan-at/kotlin-eventdispatch) · [TypeScript](https://github.com/cyan-at/typescript-eventdispatch); all follow the [spec](https://github.com/pontlabsai/eventdispatch-spec).
 
 ---
 
