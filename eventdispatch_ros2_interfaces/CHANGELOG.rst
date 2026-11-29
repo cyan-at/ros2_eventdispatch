@@ -2,9 +2,9 @@
 Changelog for package eventdispatch_ros2_interfaces
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-0.4.0 (2026-11-28)
+0.3.1 (2026-11-28)
 ------------------
-* Version bump with eventdispatch_python 0.4.0; no interface changes
+* Version bump with eventdispatch_python 0.3.1; no interface changes
 * Contributors: Charlie Yan
 
 0.3.0 (2026-11-23)

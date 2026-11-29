@@ -2,7 +2,7 @@
 Changelog for package eventdispatch_python
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-0.4.0 (2026-11-28)
+0.3.1 (2026-11-28)
 ------------------
 * Breaking: eventdispatch.learning renamed eventdispatch.recording (no alias)
 * example_learning renamed example_recording

@@ -2,9 +2,9 @@
 Changelog for package eventdispatch_ros2
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-0.4.0 (2026-11-28)
+0.3.1 (2026-11-28)
 ------------------
-* Version bump with eventdispatch_python 0.4.0 (learning module renamed recording); no changes to ed_node
+* Version bump with eventdispatch_python 0.3.1 (learning module renamed recording); no changes to ed_node
 * Contributors: Charlie Yan
 
 0.3.0 (2026-11-23)
