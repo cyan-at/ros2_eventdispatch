@@ -11,6 +11,8 @@ Changelog for package eventdispatch_python
 * Fix: an empty queue item on a CS dispatch is skipped instead of raising
 * Fix: the drain loop releases the queue lock on shutdown and on a hook exception
 * Refactor: one run() for every queue dispatch, with idle() / drain() / after_drain() hooks; SimClockCSBQCVED overrides hooks instead of run()
+* Fix: a failed dispatch still releases its event; a failing finish or run_outcome no longer kills the sim driver
+* Fix: SimClockCSBQCVED.cancel of an id that is not pending is a no-op
 * Contributors: Charlie Yan
 
 0.3.1 (2026-11-28)
