@@ -2,6 +2,13 @@
 Changelog for package eventdispatch_python
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+0.3.2 (2026-11-28)
+------------------
+* Fix: a CSWait rejected for overlapping a live CSWait no longer blocks the drain
+* Fix: CSWait / CSBQCVED hold both cs_registry_l and cs_cv_l when updating the CS registry
+* SimClockCSBQCVED reads cs_set under cs_cv_l
+* Contributors: Charlie Yan
+
 0.3.1 (2026-11-28)
 ------------------
 * Breaking: eventdispatch.learning renamed eventdispatch.recording (no alias)
