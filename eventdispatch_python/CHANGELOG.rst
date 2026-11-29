@@ -7,6 +7,8 @@ Changelog for package eventdispatch_python
 * Fix: a CSWait rejected for overlapping a live CSWait no longer blocks the drain
 * Fix: CSWait / CSBQCVED hold both cs_registry_l and cs_cv_l when updating the CS registry
 * SimClockCSBQCVED reads cs_set under cs_cv_l
+* CSWaits never overlap: the CS gate also rejects overlap with an earlier CSWait in the same batch; one hash lookup per left
+* Fix: an empty queue item on a CS dispatch is skipped instead of raising
 * Contributors: Charlie Yan
 
 0.3.1 (2026-11-28)
