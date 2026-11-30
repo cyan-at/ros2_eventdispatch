@@ -1,6 +1,6 @@
 eventdispatch_ros2_interfaces:
   source:
     type: git
-    url: https://github.com/cyan-at/eventdispatch_ros2_interfaces.git
+    url: https://github.com/pontlabsai/ros2_eventdispatch.git
     version: main
   status: developed
